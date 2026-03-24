@@ -4,6 +4,9 @@
 
 Este benchmark compara 3 arquiteturas distintas de AI coding frameworks de forma técnica e rigorosa.
 
+Produzido por Jean Mariano Duarte 
+Empresa: Riaworks.ai
+
 | Produto | Versão | Tipo | Instalação | Fonte |
 |---------|--------|------|-----------|-------|
 | BMAD-METHOD | v6.1 | Framework de prompts (XML/Markdown) | Local no projeto | `z_instalacoes/bmad6/` |
@@ -17,17 +20,15 @@ Este benchmark compara 3 arquiteturas distintas de AI coding frameworks de forma
 ---
 
 ## Estrutura de Reports
-
 ```
-reports/
-  bmad61/          ← análise BMAD v6.1
-    agents/
-    modules/
-  aiox5/           ← análise AIOX V5
-    agents/
-  gsd2/            ← análise GSD2 v2.10.6
-  comparative/     ← comparações entre os 3
-  benchmark-final.md
+bmad61/          ← análise BMAD v6.1
+agents/
+modules/
+aiox5/           ← análise AIOX V5
+agents/
+gsd2/            ← análise GSD2 v2.10.6
+comparative/     ← comparações entre os 3
+benchmark-final.md
 ```
 
 ---
@@ -64,4 +65,4 @@ TERMINAL 5 (sequencial) → phase5-benchmark-final.md
 | AIOX linhas JS | ~7.000 linhas | ~70.284 linhas (core: 69.958 + hooks: 326) | Contagem anterior incorreta por 10x |
 | GSD2 | Ausente | Adicionado (fase 3) | Novo produto no benchmark |
 | Comparativo | 2 produtos | 3 produtos | Inclusão do GSD2 |
-| Reports path | reports/aiox5/ e reports/bmad6/ | reports/aiox5/, reports/bmad61/, reports/gsd2/ | Padronização |
+| Reports path | aiox5/ e bmad6/ | aiox5/, bmad61/, gsd2/ | Padronização |
